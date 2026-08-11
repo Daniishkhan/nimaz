@@ -1,0 +1,6 @@
+.DS_Store
+.build/
+.pi-subagents/
+.swiftpm/xcode/
+*.xcuserstate
+xcuserdata/
